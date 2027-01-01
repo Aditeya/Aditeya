@@ -39,8 +39,11 @@ I build backend systems and small tools in Rust, and I care about systems that s
   <img src="https://img.shields.io/badge/-HTMX-3e6157?style=flat-square&logo=htmx&logoColor=white" alt="HTMX" />
 </p>
 
-## Projects
+## Pinned projects
 
-- [moa-payments](https://github.com/Aditeya/moa-payments) — REST payments API in Rust with Actix Web, Diesel, and PostgreSQL.
-- [aditeya.dev](https://aditeya.dev) — personal site, server-rendered in Rust with Axum and HTMX.
-- [tabularis-clickhouse-plugin](https://github.com/Aditeya/tabularis-clickhouse-plugin) — ClickHouse driver plugin for the Tabularis database client.
+- [hopalong-visoxide](https://github.com/Aditeya/hopalong-visoxide) — Real-time Barry Martin Hopalong orbits visualizer in Rust with egui and wgpu.
+- [maus_raytracing_in_one_weekend](https://github.com/Aditeya/maus_raytracing_in_one_weekend) — Ray tracer in Rust, following Ray Tracing in One Weekend.
+- [smpl-payments](https://github.com/Aditeya/smpl-payments) — Payments server in Rust with Axum, Diesel, and PostgreSQL.
+- [tgs](https://github.com/Aditeya/tgs) — Small game system emulator in Rust for the Darkscience Code Contest.
+- [C-Grid](https://github.com/Aditeya/C-Grid) — SDL grid renderer in C with keyboard controls.
+- [dotfiles](https://github.com/Aditeya/dotfiles) — Linux dotfiles for bspwm and friends, deployed with dotter.
